@@ -1,0 +1,15 @@
+# AI Employee - Silver Tier Dependencies
+# Install with: pip install -r requirements_silver.txt
+
+# Core dependencies (from Bronze Tier)
+watchdog>=4.0.0
+
+# Gmail API (for Gmail Watcher and Email MCP Server)
+google-api-python-client>=2.0.0
+google-auth-httplib2>=0.1.0
+google-auth-oauthlib>=1.0.0
+
+# Playwright (for WhatsApp Watcher and LinkedIn Poster)
+playwright>=1.40.0
+
+# Note: After installing, run: playwright install
